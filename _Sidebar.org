@@ -1,6 +1,6 @@
 title
 - title
-- [[link][www.baidu.com]]
+- [[firstLocalPage][www.baidu.com]]
 * title
 ** title
 ** [[linktitle]]
